@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171310">
+<link rel="icon" href="data:,">
+<title>WORD FORGE — fuse a word</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="app" aria-live="polite">
+  <header class="brand"><span class="brand-mark" aria-hidden="true">⚒</span><span>THE WORD FORGE</span><span class="brand-rule"></span><span class="brand-note">A COMPOUND WORD ARCADE</span></header>
+  <section id="start-screen" class="screen start-screen">
+    <div class="hero">
+      <div class="eyebrow"><i></i> WORDS ARE YOUR RAW MATERIAL</div>
+      <h1>WORD <span>FORGE</span></h1>
+      <p class="hero-copy">Two words go in. One brilliant word comes out.</p>
+      <div class="demo" aria-label="SUN plus FLOWER forges SUNFLOWER">
+        <span class="demo-tile">SUN</span><b>+</b><span class="demo-tile">FLOWER</span><b class="demo-arrow">↘</b><span class="demo-result">SUNFLOWER</span>
+      </div>
+    </div>
+    <div class="howto">
+      <h2>THE ART OF THE FUSE</h2>
+      <div class="rules-grid">
+        <article><span class="rule-number">01</span><div><h3>Find the fit</h3><p>Tap two word tiles that join into a real compound.</p></div></article>
+        <article><span class="rule-number">02</span><div><h3>Build your streak</h3><p>Correct fuses score letters × 10 × combo. Every clean fuse raises combo.</p></div></article>
+        <article><span class="rule-number">03</span><div><h3>Keep the sparks flying</h3><p>A wrong pair costs your streak. A right pair makes room for two fresh tiles.</p></div></article>
+        <article><span class="rule-number">04</span><div><h3>Race the clock</h3><p>Forge for 60 seconds. Finish with your score, words and best combo.</p></div></article>
+      </div>
+      <p class="controls-note">60 seconds · 12 tiles · Click/tap two or press 1–9 <span>•</span> Word combining, not letter guessing.</p>
+    </div>
+    <button id="start-button" class="forge-button">LIGHT THE FURNACE <span>→</span></button>
+  </section>
+  <section id="play-screen" class="screen play-screen hidden">
+    <div class="play-topline"><span><i class="live-dot"></i> LIVE FORGE</span><span>FUSE TWO WORDS · KEEP YOUR STREAK</span></div>
+    <div class="hud">
+      <div class="hud-stat score-stat"><span class="stat-label">SCORE</span><strong id="score">00000</strong></div>
+      <div class="hud-stat combo-stat"><span class="stat-label">COMBO</span><strong id="combo">×1</strong></div>
+      <div class="timer-wrap"><div class="timer-labels"><span>FURNACE TIME</span><strong id="time-label">60 SEC</strong></div><div class="timer-track"><div id="timer-bar"></div></div></div>
+      <div class="hud-stat words-stat"><span class="stat-label">FORGED</span><strong id="word-count">00</strong></div>
+    </div>
+    <div class="selection-line"><span id="selection-hint">CHOOSE YOUR FIRST WORD</span><span>CLICK TWO TILES TO FUSE</span></div>
+    <div id="tray" class="tray" aria-label="Word tile tray"></div>
+    <div id="feedback" class="feedback" aria-live="polite">Every compound starts with a spark.</div>
+    <div class="ledger-head"><span>FORGE LEDGER</span><span>YOUR NEW WORDS</span></div>
+    <div id="ledger" class="ledger"></div>
+    <div class="play-footer"><span>1–9 SELECT TILES</span><span>PAIR FOUND? FUSE.</span><span>60 SECONDS · MAKE IT COUNT</span></div>
+  </section>
+  <section id="end-screen" class="screen end-screen hidden">
+    <div class="end-kicker">FURNACE COOLED · YOUR WORK REMAINS</div>
+    <h1>FORGE <span>COMPLETE</span></h1>
+    <div class="end-score-card"><span>FINAL SCORE</span><strong id="final-score">0</strong></div>
+    <div class="end-stats"><div><strong id="final-words-count">0</strong><span>WORDS FORGED</span></div><div><strong id="best-combo">×1</strong><span>BEST COMBO</span></div></div>
+    <div class="results-panel"><h2>THE FORGE LEDGER</h2><div id="results-list" class="results-list"></div></div>
+    <button id="again-button" class="forge-button">FORGE AGAIN <span>↻</span></button>
+  </section>
+  <footer class="site-foot"><span>WORD FORGE <b>·</b> EST. 60 SECONDS AGO</span><span>BUILT WORD BY WORD</span></footer>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
